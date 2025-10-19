@@ -20,7 +20,6 @@ Stories planned for the **half-way checkpoint** are marked with ✅.
 | 7 | US 01.01.07 | As a user, I want to be notified if I am re-entered into a lottery. |  |  |  |
 | 8 | US 01.01.08 | As a user, I want to be able to filter events based on location, date, time, category, 
 and price. |  |  |  |
-
 | 9 | US 02.05.01 | As an organizer I want to send a notification to chosen entrants. |  |  |  |
 |10 | US 01.04.01 | As an entrant, I want to receive notification when chosen. |  |  |  |
 |11 | US 01.04.02 | As an entrant, I want to receive notification when not chosen. |  |  |  |
