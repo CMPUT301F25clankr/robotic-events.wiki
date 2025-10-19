@@ -26,7 +26,7 @@ and price. |  |  |  |
 |11 | US 01.04.02 | As an entrant, I want to receive notification when not chosen. |  |  |  |
 |12 | US 01.05.02 | As an entrant, I want to accept the invitation to register when chosen. |  |  |  |
 |13 | US 01.05.03 | As an entrant, I want to decline an invitation when chosen. |  |  |  |
-|14 | US 02.03.01 | As an organizer I want to optionally limit the number of entrants on a waiting list. |  |  |  |
+|14 | US 02.03.01 | As an organizer I want to optionally limit the number of entrants on a waiting list. |  |  | |
 |15 | US 02.06.05 | As an organizer I want to export final list as CSV. |  |  |  |
 |16 | US 02.04.01 | As an organizer I want to upload an event poster. |  |  |  |
 |17 | US 02.02.02 | As an organizer I want to see on a map where entrants joined (geolocation). |  |  |  |
