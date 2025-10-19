@@ -22,7 +22,7 @@ This is the Wiki for the **CMPUT 301 Project** developed by **Team clankr** duri
 ### **Preparation Phase (Project Part 2)**
 
 - [Product Backlog](./Product-Backlog)
-- [User Interface Mockups and Storyboard Sequences](./User-Interface-Mockups-and-Storyboards)
+- [User Interface Mockups and Storyboard Sequences](./User-Interface-Mockups-and-Storyboard-Sequences)
 - [Object-Oriented Analysis (CRC Cards)](./Object-Oriented-Analysis)
 - [Tool Use](./Tool-Use)
 
@@ -39,5 +39,5 @@ This is the Wiki for the **CMPUT 301 Project** developed by **Team clankr** duri
 - [Home](./Home)
 - [Product Backlog](./Product-Backlog)
 - [Object-Oriented Analysis](./Object-Oriented-Analysis)
-- [UI Mockups](./User-Interface-Mockups-and-Storyboards)
+- [UI Mockups](./User-Interface-Mockups-and-Storyboard-Sequences)
 - [Tool Use](./Tool-Use)
