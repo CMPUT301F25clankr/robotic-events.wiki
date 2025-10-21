@@ -14,7 +14,7 @@ Each diagram references relevant user stories from the [Product Backlog](./Produ
 **Description:**  
 Events home page - users and organizers open the app to this page. Users can view a list of events, search particular events, or filter by distance, date, time, or category. Users can click on any event block to see the event details page, where they can sign up. 
 Users can also navigate to their profile, create a new event, or register for an event by QR code.   
-**User Stories:** 1.01.03, 1.01.04
+**User Stories:** 1.01.03, 1.01.04, 1.06.01
 
 ---
 
