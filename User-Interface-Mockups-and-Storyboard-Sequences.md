@@ -53,13 +53,15 @@ A page for organizers to create events. Organizers can edit information about th
 ### Event List, Portal + Waiting List and Enrollment List (Organizer)
 ![Event List (Organizer)](https://github.com/CMPUT301F25clankr/robotic-events/blob/3b349501ae6eee8f9a6baf809c3cb70b2e03e44f/doc/wiki-images/org-event-list.jpg)
 ![Event Portal](https://github.com/CMPUT301F25clankr/robotic-events/blob/3b349501ae6eee8f9a6baf809c3cb70b2e03e44f/doc/wiki-images/org-event-portal.jpg)
-![Waiting List Viewer + Map](https://github.com/CMPUT301F25clankr/robotic-events/blob/5ce8ff3953d3af9f204a1644e5925d74c9b4c77f/doc/wiki-images/event-creation-qrcode.jpg)
-![Enrollment List Viewer + CSV Export](https://github.com/CMPUT301F25clankr/robotic-events/blob/5ce8ff3953d3af9f204a1644e5925d74c9b4c77f/doc/wiki-images/event-creation-qrcode.jpg)
+![Waiting List Viewer + Map](https://github.com/CMPUT301F25clankr/robotic-events/blob/8727b53af9413aab141a65343b065d851dad9695/doc/wiki-images/waiting-list.jpg)
+![Entrant List Viewer](https://github.com/CMPUT301F25clankr/robotic-events/blob/8727b53af9413aab141a65343b065d851dad9695/doc/wiki-images/entrant-list.jpg)
+![Enrollment List Viewer + CSV Viewer](https://github.com/CMPUT301F25clankr/robotic-events/blob/8727b53af9413aab141a65343b065d851dad9695/doc/wiki-images/entrant-list-final.jpg)
 
 **Description:**  
-The event list page is the specialized event list page for organizers, offering entrypoints to each event portal for all events owned by the organizer. The organizer can edit their event name and poster, in addition to navigating to the waiting and enrollment lists.
+The event list page is the specialized event list page for organizers, offering entrypoints to each event portal for all events owned by the organizer. The organizer can edit their event name and poster, in addition to navigating to the waiting and enrollment lists. The waiting and enrollment lists will allow the organizer to send notifications to a selection (or all) waitlisted, cancelling, or enrolled entrants.
+
 **User Stories:**
-2.01.01, 2.01.03, 2.02.03, 2.03.01, 2.04.01, 2.05.02
+2.02.01, 2.02.02, 2.06.01, 2.06.02, 2.06.03, 2.06.04, 2.06.05, 2.07.01, 2.07.02
 
 ***
 
