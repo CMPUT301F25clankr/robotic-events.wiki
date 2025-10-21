@@ -8,8 +8,8 @@ Each diagram references relevant user stories from the [Product Backlog](./Produ
 ## 🪟 Main Interface Mockups
 
 ### Home Page
-![Home Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/260d1aa844c951ae75d69da655ed2818bdc20f52/doc/wiki-images/clnkr-home-1.jpg)
-![Home Page w Filters](https://github.com/CMPUT301F25clankr/robotic-events/blob/260d1aa844c951ae75d69da655ed2818bdc20f52/doc/wiki-images/clnkr-home-2.jpg)
+![Home Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/260d1aa844c951ae75d69da655ed2818bdc20f52/doc/wiki-images/home.jpg)
+![Home Page w Filters](https://github.com/CMPUT301F25clankr/robotic-events/blob/260d1aa844c951ae75d69da655ed2818bdc20f52/doc/wiki-images/home-filter.jpg)
 ![Home Page QR Scanner](https://github.com/CMPUT301F25clankr/robotic-events/blob/7861b8b8f7174c369c297fe7f80354564fb85795/doc/wiki-images/home-qr-scan.jpg)
 
 **Description:**  
