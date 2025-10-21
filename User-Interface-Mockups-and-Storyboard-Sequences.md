@@ -15,16 +15,18 @@ Each diagram references relevant user stories from the [Product Backlog](./Produ
 **Description:**  
 Events home page - users and organizers open the app to this page. Users can view a list of events, search particular events, or filter by distance, date, time, or category. Users can click on any event block to see the event details page, where they can sign up. 
 Users can also navigate to their profile, create a new event, or register for an event by QR code.   
+
 **User Stories:** 
 1.01.03, 1.01.04, 1.06.01
 
 ### Event Details Page (User)
-![Event Details Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/0ca8bbdcde1ba20990a98fc063888d739274538c/doc/wiki-images/events-join.jpg)
-![Event Details Page (in waiting list)](https://github.com/CMPUT301F25clankr/robotic-events/blob/0ca8bbdcde1ba20990a98fc063888d739274538c/doc/wiki-images/events-leave.jpg)
+![Event Details Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/3b349501ae6eee8f9a6baf809c3cb70b2e03e44f/doc/wiki-images/events-join.jpg)
+![Event Details Page (in waiting list)](https://github.com/CMPUT301F25clankr/robotic-events/blob/3b349501ae6eee8f9a6baf809c3cb70b2e03e44f/doc/wiki-images/events-leave.jpg)
 ![Event Details Page (selected)](https://github.com/CMPUT301F25clankr/robotic-events/blob/0ca8bbdcde1ba20990a98fc063888d739274538c/doc/wiki-images/event-selected.jpg)
 
 **Description:**  
 Event details page - users and organizers can navigate here from the home page by clicking on the given event. Everyone can see the details of an event. Users can sign up for or remove themselves from the waiting list. If a user is selected from the waiting list, they can choose to accept or decline the invitation.
+
 **User Stories:**
 1.01.01, 1.01.02, 1.05.02, 1.05.03, 1.05.04, 1.06.02
 
@@ -34,6 +36,7 @@ Event details page - users and organizers can navigate here from the home page b
 
 **Description:**  
 Profile page. Users can add and edit personal information. They can also toggle notifications. From here, they can view all their past events. The Event history page contains a list of all events the user has registered for and their status wrt. the events, such as whether they were accepted or rejected.
+
 **User Stories:**
 1.02.02, 1.02.03, 1.02.04, 1.04.03
 
@@ -43,6 +46,18 @@ Profile page. Users can add and edit personal information. They can also toggle 
 
 **Description:**  
 A page for organizers to create events. Organizers can edit information about the event, including the name, event poster, registration period, and waiting list cap. 
+
+**User Stories:**
+2.01.01, 2.01.03, 2.02.03, 2.03.01, 2.04.01, 2.05.02
+
+### Event List, Portal + Waiting List and Enrollment List (Organizer)
+![Event List (Organizer)](https://github.com/CMPUT301F25clankr/robotic-events/blob/3b349501ae6eee8f9a6baf809c3cb70b2e03e44f/doc/wiki-images/org-event-list.jpg)
+![Event Portal](https://github.com/CMPUT301F25clankr/robotic-events/blob/3b349501ae6eee8f9a6baf809c3cb70b2e03e44f/doc/wiki-images/org-event-portal.jpg)
+![Waiting List Viewer + Map](https://github.com/CMPUT301F25clankr/robotic-events/blob/5ce8ff3953d3af9f204a1644e5925d74c9b4c77f/doc/wiki-images/event-creation-qrcode.jpg)
+![Enrollment List Viewer + CSV Export](https://github.com/CMPUT301F25clankr/robotic-events/blob/5ce8ff3953d3af9f204a1644e5925d74c9b4c77f/doc/wiki-images/event-creation-qrcode.jpg)
+
+**Description:**  
+The event list page is the specialized event list page for organizers, offering entrypoints to each event portal for all events owned by the organizer. The organizer can edit their event name and poster, in addition to navigating to the waiting and enrollment lists.
 **User Stories:**
 2.01.01, 2.01.03, 2.02.03, 2.03.01, 2.04.01, 2.05.02
 
