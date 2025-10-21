@@ -6,7 +6,7 @@ Agenda:
 
 Progress updates and task assignments for the group project.
 
-## Discussion & Action Items:
+Discussion & Action Items:
     •    Wiki Development
     •    Responsible: Graham
     •    Task: Develop and maintain the project wiki.
@@ -19,7 +19,7 @@ Progress updates and task assignments for the group project.
     •    Task: Create and refine the story cards for the app
     •    Blocker: Final design/look of the story cards still needs to be determined.
 
-## Next Steps:
+Next Steps:
     •    Graham to proceed with wiki setup once submission is possible.
     •    Luke and Sriman to begin app implementation.
     •    Story card team to finalize visual design before proceeding
