@@ -10,6 +10,7 @@ This is the Wiki for the **CMPUT 301 Project** developed by **Team clankr** duri
 - [🚧 Project Development](#-project-development)
   - [Preparation Phase (Project Part 2)](#preparation-phase-project-part-2)
     - [Product Backlog](./Product-Backlog)
+    - [Project Board](https://github.com/orgs/CMPUT301F25clankr/projects/5)
     - [User Interface Mockups and Storyboard Sequences](./User-Interface-Mockups-and-Storyboard-Sequences)
     - [Object-Oriented Analysis (CRC Cards)](./Object-Oriented-Analysis)
 
