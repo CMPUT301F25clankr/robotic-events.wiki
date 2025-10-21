@@ -2,9 +2,7 @@
 ## October 14th, 2025
 Attendees: Graham, Luke, Sriman, Kouta, Artem, Tolu
 
-Agenda:
-
-Progress updates and task assignments for the group project.
+Agenda: Progress updates and task assignments for the group project.
 
 Discussion & Action Items:
 ```
