@@ -31,6 +31,7 @@ Event details page - users and organizers can navigate here from the home page b
 ### Profile/Settings Page (User)
 ![Profile/Settings Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/d4881447a4a4b4f643a40a40591cf192d51be806/doc/wiki-images/profile.jpg)
 ![Event History Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/60680825e2ba6daff1b7ab87f5575361a03d5fe9/doc/wiki-images/event-history.jpg)
+
 **Description:**  
 Profile page. Users can add and edit personal information. They can also toggle notifications. From here, they can view all their past events. The Event history page contains a list of all events the user has registered for and their status wrt. the events, such as whether they were accepted or rejected.
 **User Stories:**
