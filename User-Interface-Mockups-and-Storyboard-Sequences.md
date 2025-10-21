@@ -10,6 +10,7 @@ Each diagram references relevant user stories from the [Product Backlog](./Produ
 ### Home Page:
 ![Home Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/260d1aa844c951ae75d69da655ed2818bdc20f52/doc/wiki-images/clnkr-home-1.jpg)
 ![Home Page w Filters](https://github.com/CMPUT301F25clankr/robotic-events/blob/260d1aa844c951ae75d69da655ed2818bdc20f52/doc/wiki-images/clnkr-home-2.jpg)
+![Home Page QR Scanner](https://github.com/CMPUT301F25clankr/robotic-events/blob/7861b8b8f7174c369c297fe7f80354564fb85795/doc/wiki-images/home-qr-scan.jpg)
 
 **Description:**  
 Events home page - users and organizers open the app to this page. Users can view a list of events, search particular events, or filter by distance, date, time, or category. Users can click on any event block to see the event details page, where they can sign up. 
