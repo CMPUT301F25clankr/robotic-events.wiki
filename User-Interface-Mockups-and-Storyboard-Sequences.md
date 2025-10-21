@@ -27,7 +27,10 @@ Users can also navigate to their profile, create a new event, or register for an
 Event details page - users and organizers can navigate here from the home page by clicking on the given event. Everyone can see the details of an event. Users can sign up for or remove themselves from the waiting list. If a user is selected from the waiting list, they can choose to accept or decline the invitation.
 **User Stories:**
 1.01.01, 1.01.02, 1.05.02, 1.05.03, 1.05.04, 1.06.02
----
+
+
+
+***
 
 ## 🎬 Storyboard Sequences
 
