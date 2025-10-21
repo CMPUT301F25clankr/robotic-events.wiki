@@ -7,7 +7,7 @@ Each diagram references relevant user stories from the [Product Backlog](./Produ
 
 ## 🪟 Main Interface Mockups
 
-### Home Page:
+### Home Page
 ![Home Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/260d1aa844c951ae75d69da655ed2818bdc20f52/doc/wiki-images/clnkr-home-1.jpg)
 ![Home Page w Filters](https://github.com/CMPUT301F25clankr/robotic-events/blob/260d1aa844c951ae75d69da655ed2818bdc20f52/doc/wiki-images/clnkr-home-2.jpg)
 ![Home Page QR Scanner](https://github.com/CMPUT301F25clankr/robotic-events/blob/7861b8b8f7174c369c297fe7f80354564fb85795/doc/wiki-images/home-qr-scan.jpg)
@@ -18,7 +18,7 @@ Users can also navigate to their profile, create a new event, or register for an
 **User Stories:** 
 1.01.03, 1.01.04, 1.06.01
 
-### Event Details Page (User):
+### Event Details Page (User)
 ![Event Details Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/0ca8bbdcde1ba20990a98fc063888d739274538c/doc/wiki-images/events-join.jpg)
 ![Event Details Page (in waiting list)](https://github.com/CMPUT301F25clankr/robotic-events/blob/0ca8bbdcde1ba20990a98fc063888d739274538c/doc/wiki-images/events-leave.jpg)
 ![Event Details Page (selected)](https://github.com/CMPUT301F25clankr/robotic-events/blob/0ca8bbdcde1ba20990a98fc063888d739274538c/doc/wiki-images/event-selected.jpg)
@@ -28,7 +28,13 @@ Event details page - users and organizers can navigate here from the home page b
 **User Stories:**
 1.01.01, 1.01.02, 1.05.02, 1.05.03, 1.05.04, 1.06.02
 
+### Profile/Settings Page (User)
+![Profile/Settings Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/d4881447a4a4b4f643a40a40591cf192d51be806/doc/wiki-images/profile.jpg)
 
+**Description:**  
+Profile page. Users can add and edit personal information. They can also toggle notifications. From here, they can view all their past events.
+**User Stories:**
+1.02.02, 1.02.03, 1.02.04, 1.04.03
 
 ***
 
