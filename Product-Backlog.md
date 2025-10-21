@@ -41,7 +41,6 @@ Stories planned for the **half-way checkpoint** are marked with ✅.
 | 28 | US 03.01.01 | As an admin, I want to ban users from using the app. | 3 | Medium | ✅ |
 | 29 | US 03.02.01 | As an admin, I want to delete inappropriate events. | 3 | Low | ✅ |
 | 30 | US 03.03.01 | As an admin, I want to view event and user details. | 3 | Low | ✅ |
-| 31 | US 03.04.01 | As an admin, I want to charge event admins per event creation or per attendee. | 8 | High | |
 ---
 
 ## 🔍 Notes
