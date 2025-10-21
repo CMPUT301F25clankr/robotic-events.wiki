@@ -32,7 +32,6 @@ Stories planned for the **half-way checkpoint** are marked with ✅.
 | 19 | US 02.02.03 | As an organizer, I want to manage and edit event details . | 5 | Medium | ✅ |
 | 20 | US 02.03.01 | As an organizer, I want to view attendee contact details. | 3 | Low | |
 | 21 | US 02.04.01 | As an organizer, I want to remove attendees or cancel an event. | 5 | Medium | |
-| 22 | US 02.05.01 | As an organizer, I want to choose between lottery and first come first serve selection systems. | 8 | High | ✅ |
 | 23 | US 02.05.02 | As an organizer, I want to see how many people are on the waitlist. | 2 | Low | ✅ |
 | 24 | US 02.06.01 | As an organizer, I want to receive or opt out of notifications when attendees join/leave the waitlist. | 3 | Medium | |
 | 25 | US 02.07.01 | As an organizer, I want to restrict attendance to users within a certain location range. | 5 | High | |
