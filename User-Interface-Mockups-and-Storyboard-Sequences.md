@@ -8,8 +8,8 @@ Each diagram references relevant user stories from the [Product Backlog](./Produ
 ## 🪟 Main Interface Mockups
 
 ### Home Page:
-![Home Page](doc/wiki-images/clnkr-home-1.jpg)
-![Home Page w Filters](doc/wiki-images/clnkr-home-2.jpg)
+![Home Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/260d1aa844c951ae75d69da655ed2818bdc20f52/doc/wiki-images/clnkr-home-1.jpg)
+![Home Page w Filters](https://github.com/CMPUT301F25clankr/robotic-events/blob/260d1aa844c951ae75d69da655ed2818bdc20f52/doc/wiki-images/clnkr-home-2.jpg)
 
 **Description:**  
 Events home page - users and organizers open the app to this page. Users can view a list of events, search particular events, or filter by distance, date, time, or category. Users can click on any event block to see the event details page, where they can sign up. 
