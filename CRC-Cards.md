@@ -42,8 +42,7 @@ These cards were aligned with our team's own user stories as well as the [user s
 | Ban users from the app | User |
 | Delete inappropriate events | EventAdministrator |
 | Delete inappropriate posters/images in events | EventManager |
-| View users and event admins’ details | BillingService |
-| Manage billing (charge per event or per attendee) | |
+| View users and event admins’ details | |
 | Oversee system health and rule enforcement | |
 
 ## Class: Event
@@ -106,10 +105,3 @@ These cards were aligned with our team's own user stories as well as the [user s
 | Send recommendations via app or email | EventManager |
 | Respect user preferences (opt-out option) | NotificationService |
 
-## Class: BillingService
-
-| Responsibilities | Collaborators |
-| :--- | :--- |
-| Charge event administrators (per event or per attendee) | AppAdministrator |
-| Track payment status | EventAdministrator |
-| Integrate with app administrator dashboard | |
