@@ -37,6 +37,15 @@ Profile page. Users can add and edit personal information. They can also toggle 
 **User Stories:**
 1.02.02, 1.02.03, 1.02.04, 1.04.03
 
+### Event + QR Code Creation Page (Organizer)
+![Event Creation Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/5ce8ff3953d3af9f204a1644e5925d74c9b4c77f/doc/wiki-images/event-creation.jpg)
+![QR Code Download Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/5ce8ff3953d3af9f204a1644e5925d74c9b4c77f/doc/wiki-images/event-creation-qrcode.jpg)
+
+**Description:**  
+A page for organizers to create events. Organizers can edit information about the event, including the name, event poster, registration period, and waiting list cap. 
+**User Stories:**
+2.01.01, 2.01.03, 2.02.03, 2.03.01, 2.04.01, 2.05.02
+
 ***
 
 ## 🎬 Storyboard Sequences
