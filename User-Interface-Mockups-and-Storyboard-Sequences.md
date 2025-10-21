@@ -8,8 +8,8 @@ Each diagram references relevant user stories from the [Product Backlog](./Produ
 ## 🪟 Main Interface Mockups
 
 ### Home Page:
-![Home Page](images/home_main.png)
-![Home Page w Filters](images/home_filters.png)
+![Home Page](doc/images/clnkr-home-1.png)
+![Home Page w Filters](doc/images/clnkr-home-2.png)
 
 **Description:**  
 Events home page - users and organizers open the app to this page. Users can view a list of events, search particular events, or filter by distance, date, time, or category. Users can click on any event block to see the event details page, where they can sign up. 
