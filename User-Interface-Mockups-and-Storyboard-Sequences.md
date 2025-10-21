@@ -19,7 +19,7 @@ Users can also navigate to their profile, create a new event, or register for an
 ### Event Details Page (User):
 ![Event Details Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/0ca8bbdcde1ba20990a98fc063888d739274538c/doc/wiki-images/events-join.jpg)
 ![Event Details Page (in waiting list)](https://github.com/CMPUT301F25clankr/robotic-events/blob/0ca8bbdcde1ba20990a98fc063888d739274538c/doc/wiki-images/events-leave.jpg)
-![Event Details Page (selected)](https://github.com/CMPUT301F25clankr/robotic-events/blob/0ca8bbdcde1ba20990a98fc063888d739274538c/doc/wiki-images/events-selected.jpg)
+![Event Details Page (selected)](https://github.com/CMPUT301F25clankr/robotic-events/blob/0ca8bbdcde1ba20990a98fc063888d739274538c/doc/wiki-images/event-selected.jpg)
 
 **Description:**  
 Event details page - users and organizers can navigate here from the home page by clicking on the given event. Everyone can see the details of an event 
