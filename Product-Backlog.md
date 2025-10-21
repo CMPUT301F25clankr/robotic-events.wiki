@@ -23,7 +23,7 @@ Stories planned for the **half-way checkpoint** are marked with ✅.
 | 10 | US 01.05.01 | As a user, I want to filter events by location, date, time, category, and price. | 8 | Medium | |
 | 11 | US 01.05.02 | As a user, I want to filter events by distance. | 5 | Medium | |
 | 12 | US 01.06.01 | As a user, I want to view event details and register by scanning a QR code. | 7 | High | |
-| 13 | US 01.07.01 | As a user, I want to see how many users are in a waiting list for an event. | 2 | Low | |
+| 13 | US 01.07.01 | As a user, I want to see how many users are in a waiting list for an event. | 2 | Low | ✅ |
 | 14 | US 01.08.01 | As a user, I want to receive event suggestions that match my interests. | 5 | Medium | |
 | 15 | US 01.09.01 | As a user, I want to opt out of receiving event suggestions and notifications. | 3 | Low | |
 | 16 | US 02.01.01 | As an organizer, I want to create an event admin account. | 3 | Medium | ✅ |
@@ -32,7 +32,7 @@ Stories planned for the **half-way checkpoint** are marked with ✅.
 | 19 | US 02.02.03 | As an organizer, I want to manage and edit event details . | 5 | Medium | ✅ |
 | 20 | US 02.03.01 | As an organizer, I want to view attendee contact details. | 3 | Low | |
 | 21 | US 02.04.01 | As an organizer, I want to remove attendees or cancel an event. | 5 | Medium | |
-| 22 | US 02.05.01 | As an organizer, I want to choose between lottery and first come first serve selection systems. | 8 | High | |
+| 22 | US 02.05.01 | As an organizer, I want to choose between lottery and first come first serve selection systems. | 8 | High | ✅ |
 | 23 | US 02.05.02 | As an organizer, I want to see how many people are on the waitlist. | 2 | Low | ✅ |
 | 24 | US 02.06.01 | As an organizer, I want to receive or opt out of notifications when attendees join/leave the waitlist. | 3 | Medium | |
 | 25 | US 02.07.01 | As an organizer, I want to restrict attendance to users within a certain location range. | 5 | High | |
