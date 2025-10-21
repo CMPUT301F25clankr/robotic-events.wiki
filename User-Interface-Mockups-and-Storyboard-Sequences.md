@@ -63,21 +63,32 @@ The event list page is the specialized event list page for organizers, offering 
 **User Stories:**
 2.02.01, 2.02.02, 2.06.01, 2.06.02, 2.06.03, 2.06.04, 2.06.05, 2.07.01, 2.07.02
 
+### Admin Pages
+![Admin Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/676490ca7ab1bc040577f0c070e7f953cee16242/doc/wiki-images/admin-panel-main.jpg)
+![Admin Event List](https://github.com/CMPUT301F25clankr/robotic-events/blob/676490ca7ab1bc040577f0c070e7f953cee16242/doc/wiki-images/admin-event-list.jpg)
+![Admin Profile List](https://github.com/CMPUT301F25clankr/robotic-events/blob/676490ca7ab1bc040577f0c070e7f953cee16242/doc/wiki-images/admin-profile-list.jpg)
+![Admin Image List](https://github.com/CMPUT301F25clankr/robotic-events/blob/676490ca7ab1bc040577f0c070e7f953cee16242/doc/wiki-images/admin-image-list.jpg)
+![Admin Organizer List](https://github.com/CMPUT301F25clankr/robotic-events/blob/676490ca7ab1bc040577f0c070e7f953cee16242/doc/wiki-images/admin-organizers-list.jpg)
+![Admin Organizer Notification History](https://github.com/CMPUT301F25clankr/robotic-events/blob/676490ca7ab1bc040577f0c070e7f953cee16242/doc/wiki-images/admin-notif-logs.jpg)
+
+
+**Description:**  
+Admin console accessible from home by admins only. The portal navigates to various lists where admins can browse and remove content. Admins can also ban organizers and remove profiles.   
+
+**User Stories:** 
+3.01.01, 3.02.01, 3.03.01, 3.04.01, 3.05.01, 3.06.01, 3.07.01, 3.08.01
+
 ***
 
 ## 🎬 Storyboard Sequences
 
-Below are storyboard diagrams showing the transitions between different application states.
+Below is the storyboard diagram detailing transitions between pages and their states.
 
-### Template: (Name)
-![Example Image](images/example_image.png)
-
-**Description:**  
-(Description).  
+**Google Drawing:** https://docs.google.com/drawings/d/1EGR-XC6Bnp__wbRPzucV5goFizt_hJ19yC_6rsnCS7k/edit?usp=sharing 
 
 ---
 
 ## 🧰 Tools Used
 
-Mockups and storyboards were created using **Figma**.  
+Mockups and storyboards were created using **Figma**, **Google Drawings**.  
 All diagrams are embedded as images and stored within the repository.
