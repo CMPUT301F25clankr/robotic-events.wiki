@@ -16,6 +16,13 @@ Events home page - users and organizers open the app to this page. Users can vie
 Users can also navigate to their profile, create a new event, or register for an event by QR code.   
 **User Stories:** 1.01.03, 1.01.04, 1.06.01
 
+### Event Details Page (User):
+![Event Details Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/0ca8bbdcde1ba20990a98fc063888d739274538c/doc/wiki-images/events-join.jpg)
+![Event Details Page (in waiting list)](https://github.com/CMPUT301F25clankr/robotic-events/blob/0ca8bbdcde1ba20990a98fc063888d739274538c/doc/wiki-images/events-leave.jpg)
+![Event Details Page (selected)](https://github.com/CMPUT301F25clankr/robotic-events/blob/0ca8bbdcde1ba20990a98fc063888d739274538c/doc/wiki-images/events-selected.jpg)
+
+**Description:**  
+Event details page - users and organizers can navigate here from the home page by clicking on the given event. Everyone can see the details of an event 
 ---
 
 ## 🎬 Storyboard Sequences
