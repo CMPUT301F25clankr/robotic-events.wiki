@@ -7,11 +7,13 @@ Each diagram references relevant user stories from the [Product Backlog](./Produ
 
 ## 🪟 Main Interface Mockups
 
-### Template: (Name)
-![Example Image](images/example_image.png)
+### Home Page:
+![Home Page](images/home_main.png)
+![Home Page w Filters](images/home_filters.png)
 
 **Description:**  
-(Description).  
+Events home page - users and organizers open the app to this page. Users can view a list of events, search particular events, or filter by distance, date, time, or category. Users can click on any event block to see the event details page, where they can sign up. 
+Users can also navigate to their profile, create a new event, or register for an event by QR code.   
 **User Story:** #1.
 
 ---
