@@ -89,6 +89,6 @@
 
 **Note:** User stories marked with * are for next Tuesday.
 
-### Misc:
+### Administrative (Graeme):
 - Assign Artem, Tolu on GH issues for those starred user stories.
 - Setup GitHub Actions for repo.
