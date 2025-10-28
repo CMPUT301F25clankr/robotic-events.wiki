@@ -63,7 +63,7 @@
 - Check over missing user stories on Wednesday.
 
 ### Notes:
-- Deliverable 2 - Follow Google Java style guide.  
+- Deliverable 2 - Follow [Google Java style guide.](https://google.github.io/styleguide/javaguide.html)
 - Deliverable 3 - Remember to document code.  
 - Deliverable 4 - Please implement test cases with Espresso before commencing any implementation (TDD).  
 - Deliverable 5 - Document important implemented classes (`Event`, `User`, `EventManager`, `Waitlist`, etc.) with UML (can use ChatGPT to generate PlantUML for auto gen).  
