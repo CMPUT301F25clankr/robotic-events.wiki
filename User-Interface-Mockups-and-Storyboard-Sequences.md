@@ -86,7 +86,7 @@ Below is the storyboard diagram detailing transitions between pages and their st
 
 **Google Drawing:** https://docs.google.com/drawings/d/1EGR-XC6Bnp__wbRPzucV5goFizt_hJ19yC_6rsnCS7k/edit?usp=sharing 
 
-![Project Storyboard](https://github.com/CMPUT301F25clankr/robotic-events/blob/b9074e3a3fd8283a4a7894d19ccfe7dd0afcbc84/doc/wiki-images/301%20Page%20Mockups(2).svg)
+![Project Storyboard](https://github.com/CMPUT301F25clankr/robotic-events/blob/81a32fd309376c57201167baa4dd3771f03a93df/doc/wiki-images/301%20Page%20Mockups.svg)
 
 ---
 
