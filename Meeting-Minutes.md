@@ -92,3 +92,17 @@
 ### Administrative (Graeme):
 - Assign Artem, Tolu on GH issues for those starred user stories.
 - Setup GitHub Actions for repo.
+
+---
+
+## 4th November
+**Attendees:** Luke, Kouta, Sriman, Artem, Graeme, Tolu
+###Notes:
+- Login, Sign-Up, implemented by Artem and Tolu
+- Artem experienced Firebase issue, will resolve. 
+- Kouta will work on view now that model is done.
+- Graeme & Sriman were busy, now more available to work on  CI issues and remaining user stories.
+- Sriman has exam Thursday, can be covered by others. 
+- Prof is strict saying **we need to complete half of the user stories for the halfway point.**
+- Added 2 more user stories to meet that requirement. 
+- Kouta, Luke, Graeme, and Sriman will finish what is remaining.
