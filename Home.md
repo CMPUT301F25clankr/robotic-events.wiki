@@ -43,3 +43,6 @@ This is the Wiki for the **CMPUT 301 Project** developed by **Team clankr** duri
 - [Project Board](https://github.com/orgs/CMPUT301F25clankr/projects/5)
 - [User Interface Mockups and Storyboard Sequences](./User-Interface-Mockups-and-Storyboard-Sequences)
 - [CRC Cards](./CRC-Cards)
+
+## UML Class Diagram Link
+https://raw.githubusercontent.com/CMPUT301F25clankr/robotic-events/refs/heads/main/doc/Clankr%20-%20Robotics%20Events%20Halfway%20Checkpoint%20UML.svg
