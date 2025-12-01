@@ -7,6 +7,10 @@ Each diagram references relevant user stories from the [Product Backlog](./Produ
 
 ## 🪟 Main Interface Mockups
 
+### Login Page
+![Login Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/ec5b65df1a16d8d1e83f54113d24c92bcf1edb72/doc/wiki-images/Screenshot%20from%202025-12-01%2015-20-20.png)
+**Description:** Allows users to long in to use the app OR redirects them to sign up and create an account.
+
 ### Home Page
 ![Home Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/e57f867167c0a132dcfaf940bddaf03154fb73fb/doc/wiki-images/home.jpg)
 ![Home Page w Filters](https://github.com/CMPUT301F25clankr/robotic-events/blob/e57f867167c0a132dcfaf940bddaf03154fb73fb/doc/wiki-images/home-filter.jpg)
