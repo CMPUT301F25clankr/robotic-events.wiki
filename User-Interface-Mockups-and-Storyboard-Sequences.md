@@ -55,9 +55,8 @@ A page for organizers to create events. Organizers can edit information about th
 **User Stories:**
 2.01.01, 2.01.03, 2.02.03, 2.03.01, 2.04.01, 2.05.02
 
-### Event List, Portal + Waiting List and Enrollment List (Organizer)
-![Event List (Organizer)](https://github.com/CMPUT301F25clankr/robotic-events/blob/3b349501ae6eee8f9a6baf809c3cb70b2e03e44f/doc/wiki-images/org-event-list.jpg)
-![Event Portal](https://github.com/CMPUT301F25clankr/robotic-events/blob/3b349501ae6eee8f9a6baf809c3cb70b2e03e44f/doc/wiki-images/org-event-portal.jpg)
+### Event Details/Portal + Waiting List and Enrollment List (Organizer)
+![Event Portal](https://github.com/CMPUT301F25clankr/robotic-events/blob/ec5b65df1a16d8d1e83f54113d24c92bcf1edb72/doc/wiki-images/Screenshot%20from%202025-12-01%2015-34-42.png)
 ![Waiting List Viewer + Map](https://github.com/CMPUT301F25clankr/robotic-events/blob/8727b53af9413aab141a65343b065d851dad9695/doc/wiki-images/waiting-list.jpg)
 ![Entrant List Viewer](https://github.com/CMPUT301F25clankr/robotic-events/blob/ec5b65df1a16d8d1e83f54113d24c92bcf1edb72/doc/wiki-images/Screenshot%20from%202025-12-01%2015-39-32.png)
 
