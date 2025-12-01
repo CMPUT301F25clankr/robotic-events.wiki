@@ -67,25 +67,22 @@ The event list page is the specialized event list page for organizers, offering 
 2.02.01, 2.02.02, 2.06.01, 2.06.02, 2.06.03, 2.06.04, 2.06.05, 2.07.01, 2.07.02
 
 ### Admin Pages
-![Admin Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/676490ca7ab1bc040577f0c070e7f953cee16242/doc/wiki-images/admin-panel-main.jpg)
-![Admin Event List](https://github.com/CMPUT301F25clankr/robotic-events/blob/676490ca7ab1bc040577f0c070e7f953cee16242/doc/wiki-images/admin-event-list.jpg)
-![Admin Profile List](https://github.com/CMPUT301F25clankr/robotic-events/blob/676490ca7ab1bc040577f0c070e7f953cee16242/doc/wiki-images/admin-profile-list.jpg)
+![Admin Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/ec5b65df1a16d8d1e83f54113d24c92bcf1edb72/doc/wiki-images/Screenshot%20from%202025-12-01%2015-22-00.png)
+![Admin Event List](https://github.com/CMPUT301F25clankr/robotic-events/blob/ec5b65df1a16d8d1e83f54113d24c92bcf1edb72/doc/wiki-images/Screenshot%20from%202025-12-01%2015-24-24.png)
+![Admin Profile List](https://github.com/CMPUT301F25clankr/robotic-events/blob/ec5b65df1a16d8d1e83f54113d24c92bcf1edb72/doc/wiki-images/Screenshot%20from%202025-12-01%2015-25-29.png)
 ![Admin Image List](https://github.com/CMPUT301F25clankr/robotic-events/blob/ec5b65df1a16d8d1e83f54113d24c92bcf1edb72/doc/wiki-images/Screenshot%20from%202025-12-01%2015-23-51.png)
-![Admin Organizer List](https://github.com/CMPUT301F25clankr/robotic-events/blob/676490ca7ab1bc040577f0c070e7f953cee16242/doc/wiki-images/admin-organizers-list.jpg)
-![Admin Organizer Notification History](https://github.com/CMPUT301F25clankr/robotic-events/blob/676490ca7ab1bc040577f0c070e7f953cee16242/doc/wiki-images/admin-notif-logs.jpg)
 
 **Description:**  
 Admin console accessible from home by admins only. The portal navigates to various lists where admins can browse and remove content. Admins can also ban organizers and remove profiles.
+
+**User Stories:** 
+3.01.01, 3.02.01, 3.03.01, 3.04.01, 3.05.01, 3.06.01, 3.07.01, 3.08.01
 
 ### Notification Page (User/Organizer)
 ![Notif Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/ec5b65df1a16d8d1e83f54113d24c92bcf1edb72/doc/wiki-images/Screenshot%20from%202025-12-01%2015-42-55.png)
 
 **Description:**
 Allows users to see if they've been accepted to an event. Organizers will also be notified when the first person signs up to the waitlist for their event.
-   
-
-**User Stories:** 
-3.01.01, 3.02.01, 3.03.01, 3.04.01, 3.05.01, 3.06.01, 3.07.01, 3.08.01
 
 ***
 
