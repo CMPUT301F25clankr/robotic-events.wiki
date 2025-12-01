@@ -59,8 +59,7 @@ A page for organizers to create events. Organizers can edit information about th
 ![Event List (Organizer)](https://github.com/CMPUT301F25clankr/robotic-events/blob/3b349501ae6eee8f9a6baf809c3cb70b2e03e44f/doc/wiki-images/org-event-list.jpg)
 ![Event Portal](https://github.com/CMPUT301F25clankr/robotic-events/blob/3b349501ae6eee8f9a6baf809c3cb70b2e03e44f/doc/wiki-images/org-event-portal.jpg)
 ![Waiting List Viewer + Map](https://github.com/CMPUT301F25clankr/robotic-events/blob/8727b53af9413aab141a65343b065d851dad9695/doc/wiki-images/waiting-list.jpg)
-![Entrant List Viewer](https://github.com/CMPUT301F25clankr/robotic-events/blob/8727b53af9413aab141a65343b065d851dad9695/doc/wiki-images/entrant-list.jpg)
-![Enrollment List Viewer + CSV Viewer](https://github.com/CMPUT301F25clankr/robotic-events/blob/8727b53af9413aab141a65343b065d851dad9695/doc/wiki-images/entrant-list-final.jpg)
+![Entrant List Viewer](https://github.com/CMPUT301F25clankr/robotic-events/blob/ec5b65df1a16d8d1e83f54113d24c92bcf1edb72/doc/wiki-images/Screenshot%20from%202025-12-01%2015-39-32.png)
 
 **Description:**  
 The event list page is the specialized event list page for organizers, offering entrypoints to each event portal for all events owned by the organizer. The organizer can edit their event name and poster, in addition to navigating to the waiting and enrollment lists. The waiting and enrollment lists will allow the organizer to send notifications to a selection (or all) waitlisted, cancelling, or enrolled entrants.
