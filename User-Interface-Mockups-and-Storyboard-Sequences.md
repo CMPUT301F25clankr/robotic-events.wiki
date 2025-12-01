@@ -12,6 +12,11 @@ Each diagram references relevant user stories from the [Product Backlog](./Produ
 
 **Description:** Allows users to log in to use the app OR redirects them to sign up and create an account.
 
+### Account Creation Page
+![Account Creation](https://github.com/CMPUT301F25clankr/robotic-events/blob/4c3e8b24417d0ba19c447652e46c689bd2992a89/doc/wiki-images/Screenshot%20from%202025-12-01%2015-58-42.png)
+
+**Description:** Allows users to create a new account to use the app - redirected here from Login Page.
+
 ### Home Page
 ![Home Page w Filters](https://github.com/CMPUT301F25clankr/robotic-events/blob/ec5b65df1a16d8d1e83f54113d24c92bcf1edb72/doc/wiki-images/Screenshot%20from%202025-12-01%2015-31-54.png)
 ![Home Page QR Scanner](https://github.com/CMPUT301F25clankr/robotic-events/blob/ec5b65df1a16d8d1e83f54113d24c92bcf1edb72/doc/wiki-images/Screenshot%20from%202025-12-01%2015-33-02.png)
