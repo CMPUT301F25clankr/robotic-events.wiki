@@ -45,4 +45,4 @@ This is the Wiki for the **CMPUT 301 Project** developed by **Team clankr** duri
 - [CRC Cards](./CRC-Cards)
 
 ## UML Class Diagram Link
-- [UML Class Diagram](https://raw.githubusercontent.com/CMPUT301F25clankr/robotic-events/refs/heads/main/doc/Clankr%20-%20Robotics%20Events%20Halfway%20Checkpoint%20UML.svg)
+- [UML Class Diagram](https://github.com/CMPUT301F25clankr/robotic-events/blob/306f09c01997ae2cf19e2348474bb971f12674fc/doc/Clankr%20-%20Robotics%20Events%20UML.svg)
