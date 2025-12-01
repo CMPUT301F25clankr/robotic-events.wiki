@@ -74,9 +74,15 @@ The event list page is the specialized event list page for organizers, offering 
 ![Admin Organizer List](https://github.com/CMPUT301F25clankr/robotic-events/blob/676490ca7ab1bc040577f0c070e7f953cee16242/doc/wiki-images/admin-organizers-list.jpg)
 ![Admin Organizer Notification History](https://github.com/CMPUT301F25clankr/robotic-events/blob/676490ca7ab1bc040577f0c070e7f953cee16242/doc/wiki-images/admin-notif-logs.jpg)
 
-
 **Description:**  
-Admin console accessible from home by admins only. The portal navigates to various lists where admins can browse and remove content. Admins can also ban organizers and remove profiles.   
+Admin console accessible from home by admins only. The portal navigates to various lists where admins can browse and remove content. Admins can also ban organizers and remove profiles.
+
+### Notification Page (User/Organizer)
+![Notif Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/ec5b65df1a16d8d1e83f54113d24c92bcf1edb72/doc/wiki-images/Screenshot%20from%202025-12-01%2015-42-55.png)
+
+**Description:**
+Allows users to see if they've been accepted to an event. Organizers will also be notified when the first person signs up to the waitlist for their event.
+   
 
 **User Stories:** 
 3.01.01, 3.02.01, 3.03.01, 3.04.01, 3.05.01, 3.06.01, 3.07.01, 3.08.01
