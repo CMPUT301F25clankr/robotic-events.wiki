@@ -23,10 +23,10 @@ Each diagram references relevant user stories from the [Product Backlog](./Produ
 
 **Description:**  
 Events home page - users and organizers open the app to this page. Users can view a list of events, search particular events, or filter by date, time, or category. Users can click on any event block to see the event details page, where they can sign up. 
-Users can also navigate to their profile, create a new event, or register for an event by QR code.   
+Users can also navigate to their profile, create a new event, or register for an event by QR code. They can also click 'My Events' to view the events they signed up for.
 
 **User Stories:** 
-1.01.03, 1.01.04, 1.06.01
+1.01.03, 1.01.04, 1.06.01, 1.02.02, 1.02.03, 1.02.04, 1.04.03
 
 ### Event Details Page (User)
 ![Event Details Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/3b349501ae6eee8f9a6baf809c3cb70b2e03e44f/doc/wiki-images/events-join.jpg)
@@ -40,11 +40,10 @@ Event details page - users and organizers can navigate here from the home page b
 1.01.01, 1.01.02, 1.05.02, 1.05.03, 1.05.04, 1.06.02
 
 ### Profile/Settings Page (User)
-![Profile/Settings Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/d4881447a4a4b4f643a40a40591cf192d51be806/doc/wiki-images/profile.jpg)
-![Event History Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/60680825e2ba6daff1b7ab87f5575361a03d5fe9/doc/wiki-images/event-history.jpg)
+![Profile/Settings Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/306f09c01997ae2cf19e2348474bb971f12674fc/doc/wiki-images/Screenshot%20from%202025-12-01%2016-20-30.png)
 
 **Description:**  
-Profile page. Users can add and edit personal information. They can also toggle notifications. From here, they can view all their past events. The Event history page contains a list of all events the user has registered for and their status wrt. the events, such as whether they were accepted or rejected.
+Profile page. Users can add and edit personal information. They can also toggle notifications.
 
 **User Stories:**
 1.02.02, 1.02.03, 1.02.04, 1.04.03
