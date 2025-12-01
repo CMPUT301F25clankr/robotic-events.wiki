@@ -9,7 +9,8 @@ Each diagram references relevant user stories from the [Product Backlog](./Produ
 
 ### Login Page
 ![Login Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/ec5b65df1a16d8d1e83f54113d24c92bcf1edb72/doc/wiki-images/Screenshot%20from%202025-12-01%2015-20-20.png)
-**Description:** Allows users to long in to use the app OR redirects them to sign up and create an account.
+
+**Description:** Allows users to log in to use the app OR redirects them to sign up and create an account.
 
 ### Home Page
 ![Home Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/e57f867167c0a132dcfaf940bddaf03154fb73fb/doc/wiki-images/home.jpg)
@@ -44,9 +45,9 @@ Profile page. Users can add and edit personal information. They can also toggle 
 **User Stories:**
 1.02.02, 1.02.03, 1.02.04, 1.04.03
 
-### Event + QR Code Creation Page (Organizer)
-![Event Creation Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/5ce8ff3953d3af9f204a1644e5925d74c9b4c77f/doc/wiki-images/event-creation.jpg)
-![QR Code Download Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/5ce8ff3953d3af9f204a1644e5925d74c9b4c77f/doc/wiki-images/event-creation-qrcode.jpg)
+### Event + QR Code Dialog (Organizer)
+![Event Creation Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/ec5b65df1a16d8d1e83f54113d24c92bcf1edb72/doc/wiki-images/Screenshot%20from%202025-12-01%2015-42-11.png)
+![QR Code Download Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/ec5b65df1a16d8d1e83f54113d24c92bcf1edb72/doc/wiki-images/Screenshot%20from%202025-12-01%2015-35-50.png)
 
 **Description:**  
 A page for organizers to create events. Organizers can edit information about the event, including the name, event poster, registration period, and waiting list cap. 
@@ -71,7 +72,7 @@ The event list page is the specialized event list page for organizers, offering 
 ![Admin Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/676490ca7ab1bc040577f0c070e7f953cee16242/doc/wiki-images/admin-panel-main.jpg)
 ![Admin Event List](https://github.com/CMPUT301F25clankr/robotic-events/blob/676490ca7ab1bc040577f0c070e7f953cee16242/doc/wiki-images/admin-event-list.jpg)
 ![Admin Profile List](https://github.com/CMPUT301F25clankr/robotic-events/blob/676490ca7ab1bc040577f0c070e7f953cee16242/doc/wiki-images/admin-profile-list.jpg)
-![Admin Image List](https://github.com/CMPUT301F25clankr/robotic-events/blob/676490ca7ab1bc040577f0c070e7f953cee16242/doc/wiki-images/admin-image-list.jpg)
+![Admin Image List](https://github.com/CMPUT301F25clankr/robotic-events/blob/ec5b65df1a16d8d1e83f54113d24c92bcf1edb72/doc/wiki-images/Screenshot%20from%202025-12-01%2015-23-51.png)
 ![Admin Organizer List](https://github.com/CMPUT301F25clankr/robotic-events/blob/676490ca7ab1bc040577f0c070e7f953cee16242/doc/wiki-images/admin-organizers-list.jpg)
 ![Admin Organizer Notification History](https://github.com/CMPUT301F25clankr/robotic-events/blob/676490ca7ab1bc040577f0c070e7f953cee16242/doc/wiki-images/admin-notif-logs.jpg)
 
