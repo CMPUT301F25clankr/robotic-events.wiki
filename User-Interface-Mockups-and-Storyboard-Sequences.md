@@ -13,12 +13,11 @@ Each diagram references relevant user stories from the [Product Backlog](./Produ
 **Description:** Allows users to log in to use the app OR redirects them to sign up and create an account.
 
 ### Home Page
-![Home Page](https://github.com/CMPUT301F25clankr/robotic-events/blob/e57f867167c0a132dcfaf940bddaf03154fb73fb/doc/wiki-images/home.jpg)
-![Home Page w Filters](https://github.com/CMPUT301F25clankr/robotic-events/blob/e57f867167c0a132dcfaf940bddaf03154fb73fb/doc/wiki-images/home-filter.jpg)
-![Home Page QR Scanner](https://github.com/CMPUT301F25clankr/robotic-events/blob/7861b8b8f7174c369c297fe7f80354564fb85795/doc/wiki-images/home-qr-scan.jpg)
+![Home Page w Filters](https://github.com/CMPUT301F25clankr/robotic-events/blob/ec5b65df1a16d8d1e83f54113d24c92bcf1edb72/doc/wiki-images/Screenshot%20from%202025-12-01%2015-31-54.png)
+![Home Page QR Scanner](https://github.com/CMPUT301F25clankr/robotic-events/blob/ec5b65df1a16d8d1e83f54113d24c92bcf1edb72/doc/wiki-images/Screenshot%20from%202025-12-01%2015-33-02.png)
 
 **Description:**  
-Events home page - users and organizers open the app to this page. Users can view a list of events, search particular events, or filter by distance, date, time, or category. Users can click on any event block to see the event details page, where they can sign up. 
+Events home page - users and organizers open the app to this page. Users can view a list of events, search particular events, or filter by date, time, or category. Users can click on any event block to see the event details page, where they can sign up. 
 Users can also navigate to their profile, create a new event, or register for an event by QR code.   
 
 **User Stories:** 
